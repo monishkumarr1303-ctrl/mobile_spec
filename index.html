@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mobile Specs & Compare</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>📱 Mobile Portfolio</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#catalog">Catalog</a>
+      <a href="#compare">Compare</a>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h1>Discover Your Perfect Mobile</h1>
+    <p>Explore the latest smartphones with detailed specs and compare features side-by-side</p>
+  </section>
+
+  <section id="catalog">
+    <h2>Mobile Catalog</h2>
+    <input type="text" id="searchInput" placeholder="Search mobiles..." oninput="filterMobiles()" />
+    <div class="grid" id="mobileGrid"></div>
+  </section>
+
+  <section id="compare">
+    <h2>Compare Mobiles</h2>
+    <div class="compare-selectors">
+      <select id="phone1" onchange="renderComparison()">
+        <option value="">-- Select Phone 1 --</option>
+      </select>
+      <select id="phone2" onchange="renderComparison()">
+        <option value="">-- Select Phone 2 --</option>
+      </select>
+    </div>
+    <div id="comparisonTable"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 MobileSpec</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
